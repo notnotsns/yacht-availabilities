@@ -28,8 +28,17 @@
       "route": "Paros, Greece \u2192 Athens, Greece",
       "firstSeen": "2026-10-13",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Aug 27, 2027",
+      "end": "Sep 3, 2027",
+      "days": "7 days",
+      "route": "Zakynthos, Greece \u2192 Lefkas, Greece",
+      "firstSeen": "2026-12-01",
+      "isNew": true
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-11-30"
+  "checkedAt": "2026-12-01"
 }

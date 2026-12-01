@@ -7,7 +7,7 @@
   "length": "78.7 feet",
   "yachtType": "Catamaran",
   "isCatamaran": true,
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-01",
   "bookings": [
     {
       "status": "Booked",
@@ -26,6 +26,24 @@
       "route": "Athens, Greece",
       "firstSeen": "2026-10-20",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Jun 21, 2027",
+      "end": "Jun 27, 2027",
+      "days": "6 days",
+      "route": "Athens, Greece \u2192 Sifnos, Greece",
+      "firstSeen": "2026-12-01",
+      "isNew": true
+    },
+    {
+      "status": "Hold",
+      "start": "Jul 10, 2027",
+      "end": "Jul 17, 2027",
+      "days": "7 days",
+      "route": "Lefkas, Greece",
+      "firstSeen": "2026-12-01",
+      "isNew": true
     },
     {
       "status": "Booked",
