@@ -18,20 +18,9 @@
       "days": "15 days",
       "route": "Athens, Greece",
       "firstSeen": "2026-12-01",
-      "isNew": true
+      "isNew": false
     }
   ],
-  "cancelled": [
-    {
-      "status": "Booked",
-      "start": "Aug 30, 2027",
-      "end": "Sep 30, 2027",
-      "days": "31 days",
-      "route": "Athens, Greece",
-      "firstSeen": "2026-10-29",
-      "isNew": false,
-      "disappearedAt": "2026-12-01"
-    }
-  ],
-  "checkedAt": "2026-12-01"
+  "cancelled": [],
+  "checkedAt": "2026-12-02"
 }

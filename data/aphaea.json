@@ -36,7 +36,7 @@
       "days": "7 days",
       "route": "Athens, Greece",
       "firstSeen": "2026-12-01",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -63,7 +63,7 @@
       "days": "7 days",
       "route": "Athens, Greece",
       "firstSeen": "2026-12-01",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -81,7 +81,7 @@
       "days": "6 days",
       "route": "Athens, Greece \u2192 Kefalonia, Greece",
       "firstSeen": "2026-12-01",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -120,17 +120,6 @@
       "isNew": false
     }
   ],
-  "cancelled": [
-    {
-      "status": "Booked",
-      "start": "Jul 30, 2027",
-      "end": "Aug 13, 2027",
-      "days": "14 days",
-      "route": "Athens, Greece",
-      "firstSeen": "2026-10-29",
-      "isNew": false,
-      "disappearedAt": "2026-12-01"
-    }
-  ],
-  "checkedAt": "2026-12-01"
+  "cancelled": [],
+  "checkedAt": "2026-12-02"
 }
