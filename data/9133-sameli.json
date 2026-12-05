@@ -18,7 +18,7 @@
       "days": "6 days",
       "route": "Corfu, Greece",
       "firstSeen": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -40,5 +40,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-04"
+  "checkedAt": "2026-12-05"
 }

@@ -72,7 +72,7 @@
       "days": "7 days",
       "route": "Corfu, Greece",
       "firstSeen": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -82,8 +82,17 @@
       "route": "Skiathos",
       "firstSeen": "2026-10-07",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Jun 4, 2028",
+      "end": "Jun 14, 2028",
+      "days": "10 days",
+      "route": "Athens, Greece",
+      "firstSeen": "2026-12-05",
+      "isNew": true
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-04"
+  "checkedAt": "2026-12-05"
 }
