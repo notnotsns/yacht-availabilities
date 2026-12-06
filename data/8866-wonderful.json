@@ -12,15 +12,6 @@
   "crew": 3,
   "bookings": [
     {
-      "status": "Unavailable",
-      "start": "Oct 1, 2026",
-      "end": "Dec 5, 2026",
-      "days": "65 days",
-      "route": "Cannes, France \u2192 Saint  Marten, West Indies",
-      "firstSeen": "2026-09-26",
-      "isNew": false
-    },
-    {
       "status": "Booked",
       "start": "Dec 27, 2026",
       "end": "Jan 3, 2027",
@@ -66,6 +57,17 @@
       "isNew": false
     }
   ],
-  "cancelled": [],
-  "checkedAt": "2026-12-05"
+  "cancelled": [
+    {
+      "status": "Unavailable",
+      "start": "Oct 1, 2026",
+      "end": "Dec 5, 2026",
+      "days": "65 days",
+      "route": "Cannes, France \u2192 Saint  Marten, West Indies",
+      "firstSeen": "2026-09-26",
+      "isNew": false,
+      "disappearedAt": "2026-12-06"
+    }
+  ],
+  "checkedAt": "2026-12-06"
 }
