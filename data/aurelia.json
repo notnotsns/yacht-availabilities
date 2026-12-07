@@ -54,7 +54,7 @@
       "days": "12 days",
       "route": "Athens, Greece",
       "firstSeen": "2026-12-06",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -63,7 +63,7 @@
       "days": "7 days",
       "route": "Athens, Greece",
       "firstSeen": "2026-12-06",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -72,7 +72,7 @@
       "days": "6 days",
       "route": "Athens, Greece",
       "firstSeen": "2026-12-06",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -94,5 +94,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-06"
+  "checkedAt": "2026-12-07"
 }

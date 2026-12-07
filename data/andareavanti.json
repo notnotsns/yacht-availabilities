@@ -118,8 +118,17 @@
       "route": "Corfu, Greece",
       "firstSeen": "2026-10-29",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Oct 1, 2027",
+      "end": "Oct 8, 2027",
+      "days": "7 days",
+      "route": "Athens, Greece",
+      "firstSeen": "2026-12-07",
+      "isNew": true
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-06"
+  "checkedAt": "2026-12-07"
 }

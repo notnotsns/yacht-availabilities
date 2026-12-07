@@ -57,17 +57,6 @@
       "isNew": false
     }
   ],
-  "cancelled": [
-    {
-      "status": "Unavailable",
-      "start": "Oct 1, 2026",
-      "end": "Dec 5, 2026",
-      "days": "65 days",
-      "route": "Cannes, France \u2192 Saint  Marten, West Indies",
-      "firstSeen": "2026-09-26",
-      "isNew": false,
-      "disappearedAt": "2026-12-06"
-    }
-  ],
-  "checkedAt": "2026-12-06"
+  "cancelled": [],
+  "checkedAt": "2026-12-07"
 }
