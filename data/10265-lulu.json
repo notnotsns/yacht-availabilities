@@ -138,6 +138,15 @@
       "isNew": false
     },
     {
+      "status": "Hold",
+      "start": "Sep 24, 2027",
+      "end": "Oct 1, 2027",
+      "days": "7 days",
+      "route": "Corfu, Greece",
+      "firstSeen": "2026-12-09",
+      "isNew": true
+    },
+    {
       "status": "Booked",
       "start": "Oct 2, 2027",
       "end": "Oct 9, 2027",
@@ -148,5 +157,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-08"
+  "checkedAt": "2026-12-09"
 }
