@@ -16,7 +16,7 @@
       "start": "May 12, 2027",
       "end": "May 26, 2027",
       "days": "14 days",
-      "route": "Athens, Greece \u2192 Ionian, Greece",
+      "route": "Athens, Greece \u2192 Corfu, Greece",
       "firstSeen": "2026-10-29",
       "isNew": false
     },
@@ -144,7 +144,7 @@
       "days": "7 days",
       "route": "Corfu, Greece",
       "firstSeen": "2026-12-09",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -157,5 +157,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-09"
+  "checkedAt": "2026-12-10"
 }

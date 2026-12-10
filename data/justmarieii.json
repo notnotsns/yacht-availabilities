@@ -12,6 +12,15 @@
   "crew": null,
   "bookings": [
     {
+      "status": "Hold",
+      "start": "Jul 18, 2027",
+      "end": "Jul 25, 2027",
+      "days": "7 days",
+      "route": "Athens, Greece \u2192 Mykonos, Greece",
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
       "status": "Booked",
       "start": "Sep 15, 2027",
       "end": "Sep 30, 2027",
@@ -22,5 +31,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-09"
+  "checkedAt": "2026-12-10"
 }
