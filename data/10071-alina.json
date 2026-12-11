@@ -66,6 +66,15 @@
       "isNew": false
     },
     {
+      "status": "Hold",
+      "start": "Aug 10, 2027",
+      "end": "Aug 17, 2027",
+      "days": "7 days",
+      "route": "Kefalonia, Greece",
+      "firstSeen": "2026-12-11",
+      "isNew": true
+    },
+    {
       "status": "Booked",
       "start": "Aug 18, 2027",
       "end": "Aug 25, 2027",
@@ -85,5 +94,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-10"
+  "checkedAt": "2026-12-11"
 }
