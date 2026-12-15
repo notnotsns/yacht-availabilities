@@ -55,8 +55,17 @@
       "route": "Athens, Greece \u2192 Paros, Greece",
       "firstSeen": "2026-10-29",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Sep 15, 2027",
+      "end": "Sep 20, 2027",
+      "days": "5 days",
+      "route": "Athens, Greece",
+      "firstSeen": "2026-12-15",
+      "isNew": true
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-14"
+  "checkedAt": "2026-12-15"
 }

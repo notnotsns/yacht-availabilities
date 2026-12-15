@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14",
+  "checkedAt": "2026-12-15",
   "yachtCount": 57,
   "yachts": [
     {
@@ -98,7 +98,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "serenissimaiii",
@@ -109,7 +109,7 @@
       "length": "78.7 feet",
       "yachtType": "Catamaran",
       "isCatamaran": true,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "bookings": [
         {
           "status": "Booked",
@@ -190,7 +190,7 @@
       "length": "66.8 feet",
       "yachtType": "Catamaran",
       "isCatamaran": true,
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "bookings": [
         {
           "status": "Booked",
@@ -339,7 +339,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "10093-christalmio80",
@@ -500,7 +500,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "aloia80",
@@ -571,7 +571,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9133-sameli",
@@ -615,7 +615,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "alma",
@@ -722,7 +722,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "d2",
@@ -829,7 +829,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "powercatsamara",
@@ -855,7 +855,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "10417-andareoltre",
@@ -962,7 +962,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "aboveandbeyond",
@@ -1006,7 +1006,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "christalmio",
@@ -1140,7 +1140,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "alexandraii",
@@ -1247,7 +1247,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "kimata",
@@ -1309,7 +1309,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9436-sunmoon",
@@ -1524,7 +1524,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9598-stephanie",
@@ -1595,7 +1595,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "pixie",
@@ -1675,7 +1675,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "dolly",
@@ -1761,7 +1761,9 @@
           "route": "Skiathos",
           "firstSeen": "2026-10-07",
           "isNew": false
-        },
+        }
+      ],
+      "cancelled": [
         {
           "status": "Hold",
           "start": "Jun 4, 2028",
@@ -1769,11 +1771,11 @@
           "days": "10 days",
           "route": "Athens, Greece",
           "firstSeen": "2026-12-05",
-          "isNew": false
+          "isNew": false,
+          "disappearedAt": "2026-12-15"
         }
       ],
-      "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "tiamo",
@@ -1862,7 +1864,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "meltemi-1",
@@ -1915,7 +1917,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "elly-ii-2",
@@ -2004,7 +2006,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9629-aether",
@@ -2019,6 +2021,15 @@
       "cabins": 4,
       "crew": 3,
       "bookings": [
+        {
+          "status": "Hold",
+          "start": "Jun 23, 2027",
+          "end": "Jun 30, 2027",
+          "days": "7 days",
+          "route": "Lavrion",
+          "firstSeen": "2026-12-15",
+          "isNew": true
+        },
         {
           "status": "Booked",
           "start": "Jul 2, 2027",
@@ -2048,7 +2059,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "8866-wonderful",
@@ -2110,7 +2121,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "adastra80",
@@ -2190,7 +2201,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "under-the-radar",
@@ -2234,7 +2245,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "grayone",
@@ -2269,7 +2280,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "genny",
@@ -2322,7 +2333,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "justmarieii",
@@ -2357,7 +2368,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "crazyhorse",
@@ -2401,7 +2412,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9788-alteya",
@@ -2445,7 +2456,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "10524-amarea",
@@ -2525,7 +2536,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9532-majestyofgreece",
@@ -2659,7 +2670,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "elly",
@@ -2748,7 +2759,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "alena",
@@ -2810,7 +2821,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "aphaea",
@@ -2935,7 +2946,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "10544-ariva",
@@ -3060,7 +3071,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "selene",
@@ -3140,7 +3151,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "astoria",
@@ -3238,7 +3249,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "allure59",
@@ -3381,7 +3392,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9789-adaranext",
@@ -3443,7 +3454,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "highjinks1",
@@ -3487,7 +3498,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "millennium-falcon-ii",
@@ -3558,7 +3569,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9521-almostaroad",
@@ -3626,10 +3637,19 @@
           "route": "Athens, Greece",
           "firstSeen": "2026-12-08",
           "isNew": false
+        },
+        {
+          "status": "Hold",
+          "start": "Sep 21, 2027",
+          "end": "Sep 28, 2027",
+          "days": "7 days",
+          "route": "Athens, Greece",
+          "firstSeen": "2026-12-15",
+          "isNew": true
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "aurelia",
@@ -3727,7 +3747,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "10265-lulu",
@@ -3888,7 +3908,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9580-sahana",
@@ -3977,7 +3997,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "amante",
@@ -4011,6 +4031,15 @@
           "isNew": false
         },
         {
+          "status": "Hold",
+          "start": "Jun 17, 2027",
+          "end": "Jun 22, 2027",
+          "days": "5 days",
+          "route": "Paros, Greece",
+          "firstSeen": "2026-12-15",
+          "isNew": true
+        },
+        {
           "status": "Booked",
           "start": "Jun 25, 2027",
           "end": "Jul 2, 2027",
@@ -4039,7 +4068,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "luckyclover",
@@ -4055,7 +4084,7 @@
       "crew": null,
       "bookings": [],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "flo",
@@ -4126,7 +4155,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "madinina",
@@ -4197,7 +4226,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "pi2",
@@ -4286,7 +4315,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "9444-adara",
@@ -4366,7 +4395,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "andiamo48",
@@ -4425,10 +4454,19 @@
           "route": "Athens, Greece \u2192 Paros, Greece",
           "firstSeen": "2026-10-29",
           "isNew": false
+        },
+        {
+          "status": "Hold",
+          "start": "Sep 15, 2027",
+          "end": "Sep 20, 2027",
+          "days": "5 days",
+          "route": "Athens, Greece",
+          "firstSeen": "2026-12-15",
+          "isNew": true
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "andareavanti",
@@ -4504,7 +4542,7 @@
           "days": "7 days",
           "route": "Kefalonia, Greece",
           "firstSeen": "2026-12-14",
-          "isNew": true
+          "isNew": false
         },
         {
           "status": "Booked",
@@ -4571,7 +4609,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "helidoni",
@@ -4615,7 +4653,7 @@
         }
       ],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     },
     {
       "slug": "endlessbeauty",
@@ -4631,7 +4669,7 @@
       "crew": null,
       "bookings": [],
       "cancelled": [],
-      "checkedAt": "2026-12-14"
+      "checkedAt": "2026-12-15"
     }
   ]
 }
