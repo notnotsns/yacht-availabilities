@@ -7,7 +7,7 @@
   "length": "66.8 feet",
   "yachtType": "Catamaran",
   "isCatamaran": true,
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "bookings": [
     {
       "status": "Booked",
@@ -53,6 +53,15 @@
       "route": "Kefalonia, Greece",
       "firstSeen": "2026-10-15",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Jul 21, 2027",
+      "end": "Jul 28, 2027",
+      "days": "7 days",
+      "route": "Kefalonia, Greece",
+      "firstSeen": "2026-12-16",
+      "isNew": true
     },
     {
       "status": "Booked",

@@ -75,7 +75,7 @@
       "isNew": false
     },
     {
-      "status": "Hold",
+      "status": "Booked",
       "start": "Aug 20, 2027",
       "end": "Aug 27, 2027",
       "days": "7 days",
@@ -130,5 +130,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-15"
+  "checkedAt": "2026-12-16"
 }

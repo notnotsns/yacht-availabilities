@@ -82,19 +82,17 @@
       "route": "Skiathos",
       "firstSeen": "2026-10-07",
       "isNew": false
-    }
-  ],
-  "cancelled": [
+    },
     {
       "status": "Hold",
-      "start": "Jun 4, 2028",
-      "end": "Jun 14, 2028",
-      "days": "10 days",
+      "start": "Jun 3, 2028",
+      "end": "Jun 10, 2028",
+      "days": "7 days",
       "route": "Athens, Greece",
-      "firstSeen": "2026-12-05",
-      "isNew": false,
-      "disappearedAt": "2026-12-15"
+      "firstSeen": "2026-12-16",
+      "isNew": true
     }
   ],
-  "checkedAt": "2026-12-15"
+  "cancelled": [],
+  "checkedAt": "2026-12-16"
 }

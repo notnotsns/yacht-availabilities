@@ -63,9 +63,9 @@
       "days": "5 days",
       "route": "Athens, Greece",
       "firstSeen": "2026-12-15",
-      "isNew": true
+      "isNew": false
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-15"
+  "checkedAt": "2026-12-16"
 }
