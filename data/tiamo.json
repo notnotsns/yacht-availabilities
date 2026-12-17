@@ -66,7 +66,7 @@
       "isNew": false
     },
     {
-      "status": "Hold",
+      "status": "Booked",
       "start": "Sep 20, 2027",
       "end": "Sep 27, 2027",
       "days": "7 days",
@@ -82,8 +82,17 @@
       "route": "Lavrion",
       "firstSeen": "2026-09-21",
       "isNew": false
+    },
+    {
+      "status": "Booked",
+      "start": "Aug 5, 2028",
+      "end": "Aug 12, 2028",
+      "days": "7 days",
+      "route": "Lavrion",
+      "firstSeen": "2026-12-17",
+      "isNew": true
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-16"
+  "checkedAt": "2026-12-17"
 }
