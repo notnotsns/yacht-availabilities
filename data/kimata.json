@@ -36,7 +36,7 @@
       "days": "7 days",
       "route": "Athens, Greece \u2192 Mykonos, Greece",
       "firstSeen": "2026-12-18",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -67,5 +67,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

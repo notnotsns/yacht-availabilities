@@ -39,15 +39,6 @@
       "isNew": false
     },
     {
-      "status": "Hold",
-      "start": "Aug 17, 2027",
-      "end": "Aug 24, 2027",
-      "days": "7 days",
-      "route": "Corfu, Greece \u2192 Lefkas, Greece",
-      "firstSeen": "2026-12-10",
-      "isNew": false
-    },
-    {
       "status": "Booked",
       "start": "Sep 9, 2027",
       "end": "Sep 18, 2027",
@@ -75,6 +66,17 @@
       "isNew": false
     }
   ],
-  "cancelled": [],
-  "checkedAt": "2026-12-18"
+  "cancelled": [
+    {
+      "status": "Hold",
+      "start": "Aug 17, 2027",
+      "end": "Aug 24, 2027",
+      "days": "7 days",
+      "route": "Corfu, Greece \u2192 Lefkas, Greece",
+      "firstSeen": "2026-12-10",
+      "isNew": false,
+      "disappearedAt": "2026-12-19"
+    }
+  ],
+  "checkedAt": "2026-12-19"
 }

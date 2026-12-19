@@ -82,8 +82,17 @@
       "route": "Athens, Greece",
       "firstSeen": "2026-10-29",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Sep 18, 2028",
+      "end": "Sep 25, 2028",
+      "days": "7 days",
+      "route": "Athens, Greece",
+      "firstSeen": "2026-12-19",
+      "isNew": true
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }

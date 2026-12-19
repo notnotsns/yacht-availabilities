@@ -7,7 +7,7 @@
   "length": "66.8 feet",
   "yachtType": "Catamaran",
   "isCatamaran": true,
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-19",
   "bookings": [
     {
       "status": "Booked",
@@ -55,7 +55,7 @@
       "isNew": false
     },
     {
-      "status": "Hold",
+      "status": "Booked",
       "start": "Jul 21, 2027",
       "end": "Jul 28, 2027",
       "days": "7 days",

@@ -48,6 +48,15 @@
       "isNew": false
     },
     {
+      "status": "Hold",
+      "start": "Jul 16, 2027",
+      "end": "Jul 25, 2027",
+      "days": "9 days",
+      "route": "Mykonos, Greece",
+      "firstSeen": "2026-12-19",
+      "isNew": true
+    },
+    {
       "status": "Booked",
       "start": "Aug 8, 2027",
       "end": "Aug 15, 2027",
@@ -67,5 +76,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-18"
+  "checkedAt": "2026-12-19"
 }
