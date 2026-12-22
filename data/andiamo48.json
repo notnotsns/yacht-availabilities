@@ -58,6 +58,15 @@
     },
     {
       "status": "Hold",
+      "start": "Sep 4, 2027",
+      "end": "Sep 11, 2027",
+      "days": "7 days",
+      "route": "Athens, Greece",
+      "firstSeen": "2026-12-22",
+      "isNew": true
+    },
+    {
+      "status": "Hold",
       "start": "Sep 15, 2027",
       "end": "Sep 20, 2027",
       "days": "5 days",
@@ -67,5 +76,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-21"
+  "checkedAt": "2026-12-22"
 }
