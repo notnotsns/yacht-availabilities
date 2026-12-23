@@ -10,7 +10,17 @@
   "guests": 6,
   "cabins": 3,
   "crew": null,
-  "bookings": [],
+  "bookings": [
+    {
+      "status": "Hold",
+      "start": "Jun 27, 2027",
+      "end": "Jul 4, 2027",
+      "days": "7 days",
+      "route": "Athens, Greece",
+      "firstSeen": "2026-12-23",
+      "isNew": true
+    }
+  ],
   "cancelled": [],
-  "checkedAt": "2026-12-22"
+  "checkedAt": "2026-12-23"
 }

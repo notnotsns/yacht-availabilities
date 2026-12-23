@@ -154,8 +154,17 @@
       "route": "Corfu, Greece \u2192 Kefalonia, Greece",
       "firstSeen": "2026-10-29",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Sep 10, 2028",
+      "end": "Sep 17, 2028",
+      "days": "7 days",
+      "route": "Corfu, Greece",
+      "firstSeen": "2026-12-23",
+      "isNew": true
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-22"
+  "checkedAt": "2026-12-23"
 }
