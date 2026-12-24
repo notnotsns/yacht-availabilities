@@ -30,6 +30,15 @@
       "isNew": false
     },
     {
+      "status": "Hold",
+      "start": "Jun 17, 2027",
+      "end": "Jun 22, 2027",
+      "days": "5 days",
+      "route": "Paros, Greece",
+      "firstSeen": "2026-12-24",
+      "isNew": true
+    },
+    {
       "status": "Booked",
       "start": "Aug 14, 2027",
       "end": "Aug 22, 2027",
@@ -66,17 +75,6 @@
       "isNew": false
     }
   ],
-  "cancelled": [
-    {
-      "status": "Hold",
-      "start": "Jun 17, 2027",
-      "end": "Jun 22, 2027",
-      "days": "5 days",
-      "route": "Paros, Greece",
-      "firstSeen": "2026-12-15",
-      "isNew": false,
-      "disappearedAt": "2026-12-23"
-    }
-  ],
-  "checkedAt": "2026-12-23"
+  "cancelled": [],
+  "checkedAt": "2026-12-24"
 }
