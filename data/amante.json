@@ -36,7 +36,7 @@
       "days": "5 days",
       "route": "Paros, Greece",
       "firstSeen": "2026-12-24",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -76,5 +76,5 @@
     }
   ],
   "cancelled": [],
-  "checkedAt": "2026-12-24"
+  "checkedAt": "2026-12-25"
 }
