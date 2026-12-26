@@ -54,7 +54,7 @@
       "days": "14 days",
       "route": "Mykonos, Greece",
       "firstSeen": "2026-12-25",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
@@ -75,17 +75,6 @@
       "isNew": false
     }
   ],
-  "cancelled": [
-    {
-      "status": "Booked",
-      "start": "Jul 16, 2027",
-      "end": "Jul 25, 2027",
-      "days": "9 days",
-      "route": "Mykonos, Greece",
-      "firstSeen": "2026-12-19",
-      "isNew": false,
-      "disappearedAt": "2026-12-25"
-    }
-  ],
-  "checkedAt": "2026-12-25"
+  "cancelled": [],
+  "checkedAt": "2026-12-26"
 }
