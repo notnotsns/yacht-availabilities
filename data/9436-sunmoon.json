@@ -201,17 +201,6 @@
       "isNew": false
     }
   ],
-  "cancelled": [
-    {
-      "status": "Booked",
-      "start": "Dec 18, 2026",
-      "end": "Dec 25, 2026",
-      "days": "7 days",
-      "route": "Tortola, TBD",
-      "firstSeen": "2026-09-21",
-      "isNew": false,
-      "disappearedAt": "2026-12-26"
-    }
-  ],
-  "checkedAt": "2026-12-26"
+  "cancelled": [],
+  "checkedAt": "2026-12-27"
 }
