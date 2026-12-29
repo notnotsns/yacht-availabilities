@@ -10,7 +10,26 @@
   "guests": 10,
   "cabins": 5,
   "crew": null,
-  "bookings": [],
+  "bookings": [
+    {
+      "status": "Booked",
+      "start": "May 1, 2027",
+      "end": "May 8, 2027",
+      "days": "7 days",
+      "route": "Santorini, Greece",
+      "firstSeen": "2026-12-29",
+      "isNew": true
+    },
+    {
+      "status": "Booked",
+      "start": "May 17, 2027",
+      "end": "May 22, 2027",
+      "days": "5 days",
+      "route": "Santorini, Greece",
+      "firstSeen": "2026-12-29",
+      "isNew": true
+    }
+  ],
   "cancelled": [],
-  "checkedAt": "2026-12-28"
+  "checkedAt": "2026-12-29"
 }
