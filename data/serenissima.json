@@ -7,7 +7,7 @@
   "length": "66.8 feet",
   "yachtType": "Catamaran",
   "isCatamaran": true,
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "bookings": [
     {
       "status": "Booked",
@@ -62,6 +62,15 @@
       "route": "Kefalonia, Greece",
       "firstSeen": "2026-12-16",
       "isNew": false
+    },
+    {
+      "status": "Hold",
+      "start": "Aug 6, 2027",
+      "end": "Aug 17, 2027",
+      "days": "11 days",
+      "route": "Preveza, Greece",
+      "firstSeen": "2026-12-31",
+      "isNew": true
     },
     {
       "status": "Booked",
