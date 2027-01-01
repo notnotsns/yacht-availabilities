@@ -7,7 +7,7 @@
   "length": "66.8 feet",
   "yachtType": "Catamaran",
   "isCatamaran": true,
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "bookings": [
     {
       "status": "Booked",
@@ -70,7 +70,7 @@
       "days": "11 days",
       "route": "Preveza, Greece",
       "firstSeen": "2026-12-31",
-      "isNew": true
+      "isNew": false
     },
     {
       "status": "Booked",
